@@ -1,8 +1,8 @@
 # Portafolio Coyaris Peña
 
-**Estudiante:** Francisca Coyaris Peña Sánchez  
+**Estudiante:** Francisca Peña  
 **Matrícula:** 20250624  
-**Grupo:** [Completar con la sección de TMM-201]  
+**Grupo:** TMM-201  
 **Tema:** Portafolio profesional  
 **Opción de maquetación:** B (Solo Flexbox)
 
