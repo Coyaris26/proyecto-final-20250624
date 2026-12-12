@@ -1,0 +1,540 @@
+/* Colores y letra que voy a usar en todas las páginas */
+:root {
+    --vino: #6a002d;
+    --rosa: #eaaaba;
+    --crema: #fcf8de;
+    --azul: #000f2a;
+    --fuente: "Myriad Variable Concept", Arial, sans-serif;
+}
+
+/* Así el padding y el borde no aumentan el ancho de las cajas */
+* {
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 95px;
+    cursor: url('../img/cursor.png') 28 3, auto;
+}
+body {
+    margin: 0;
+    font-family: var(--fuente);
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--azul);
+    background: var(--crema);
+}
+a, button, video {
+    cursor: url('../img/cursor.png') 28 3, pointer;
+}
+a {
+    color: inherit;
+}
+img {
+    display: block;
+    max-width: 100%;
+}
+.contenedor {
+    width: min(1120px, 92%);
+    margin: auto;
+}
+.solo-lectores {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
+/* El menú se queda arriba cuando bajo por la página */
+.barra {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--azul);
+    color: var(--crema);
+    border-bottom: 1px solid var(--rosa);
+}
+.navegacion, .menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+.navegacion {
+    min-height: 66px;
+    padding: 12px 0;
+}
+.marca {
+    font-family: var(--fuente);
+    font-weight: 700;
+    font-size: 1.35rem;
+    text-decoration: none;
+}
+.menu {
+    flex-wrap: wrap;
+    gap: 12px 24px;
+}
+.menu a {
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 700;
+}
+.menu a:hover, .menu a:focus-visible {
+    color: var(--rosa);
+    text-decoration: underline;
+}
+/* Portada y presentación personal */
+.portada {
+    background: var(--azul);
+    padding: 18px 0 12px;
+}
+.portada img {
+    width: min(920px, 100%);
+    margin: auto;
+}
+.perfil {
+    position: relative;
+    background: var(--rosa);
+    padding: 65px 0 52px;
+    border-top: 30px solid var(--vino);
+}
+.perfil::before {
+    content: '';
+    position: absolute;
+    top: -30px;
+    left: 10%;
+    width: 37%;
+    height: 30px;
+    background: var(--crema);
+    border-radius: 55px 55px 0 0;
+}
+.perfil::after {
+    content: '';
+    position: absolute;
+    top: -14px;
+    left: 51%;
+    width: 37%;
+    height: 14px;
+    background: var(--rosa);
+    border-radius: 35px 35px 0 0;
+}
+.presentacion {
+    display: flex;
+    gap: 42px;
+    align-items: center;
+}
+.foto-perfil {
+    flex: 1 1 43%;
+}
+.foto-perfil img {
+    width: 100%;
+}
+.biografia {
+    flex: 1 1 57%;
+}
+.biografia p {
+    line-height: 1.55;
+    margin: 0 0 12px;
+    font-size: clamp(1rem, 1.3vw, 1.12rem);
+}
+.habilidades {
+    margin-top: 24px;
+    border-top: 9px dotted var(--azul);
+    background: var(--vino);
+    color: var(--crema);
+    padding: 26px 28px;
+    border-radius: 38px;
+}
+.habilidades h3 {
+    font-size: .95rem;
+    text-transform: uppercase;
+    margin: 0 0 12px;
+    font-weight: 700;
+    font-style: normal;
+}
+.programas {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.programas li {
+    background: var(--rosa);
+    color: var(--azul);
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-weight: bold;
+}
+.columnas-perfil {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+}
+.columnas-perfil > div {
+    flex: 1 1 150px;
+}
+.columnas-perfil ul {
+    padding-left: 16px;
+    margin: 0;
+    font-size: .94rem;
+    line-height: 1.5;
+}
+/* Las carpetas se acomodan con flex y llevan a cada categoría */
+.trabajos {
+    background: repeating-linear-gradient(90deg,var(--crema) 0 52px,var(--vino) 52px 94px);
+    padding: 36px 0 66px;
+}
+.explora {
+    width: min(480px, 85%);
+    margin: 0 auto 28px;
+}
+.carpetas {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+.carpeta {
+    position: relative;
+    display: flex;
+    flex: 1 1 175px;
+    max-width: 252px;
+    aspect-ratio: 480 / 357;
+    align-items: flex-end;
+    justify-content: center;
+    background: url('../img/carpeta.png') center / contain no-repeat;
+    text-decoration: none;
+    padding: 0 8px 2px;
+    transition: transform .2s ease;
+}
+.carpeta:nth-child(even) {
+    margin-top: 100px;
+}
+.carpeta span {
+    color: var(--vino);
+    background: var(--crema);
+    border-radius: 20px;
+    padding: 4px 15px;
+    font-size: clamp(.8rem, 1.4vw, 1.05rem);
+    font-weight: bold;
+}
+.carpeta:hover, .carpeta:focus-visible {
+    transform: translateY(-10px) rotate(-2deg);
+}
+.carpeta:focus-visible, a:focus-visible {
+    outline: 3px solid var(--azul);
+    outline-offset: 4px;
+}
+/* Estilos del pie que se repite en todo el sitio */
+.pie {
+    background: var(--vino);
+    color: var(--crema);
+    padding: 24px 20px;
+    text-align: center;
+}
+.pie img {
+    width: min(310px, 90%);
+    margin: auto;
+}
+.pie h2 {
+    margin: 8px 0 12px;
+    font-size: 1.2rem;
+}
+.pie address {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px 24px;
+    font-style: normal;
+}
+.pie a:hover {
+    color: var(--rosa);
+}
+.pie p {
+    font-size: .8rem;
+    margin: 20px 0 0;
+}
+/* Encabezado de las páginas interiores */
+.cabecera-galeria {
+    color: var(--crema);
+    background: var(--azul);
+    padding: 48px 0;
+}
+.cabecera-galeria h1 {
+    font-family: var(--fuente);
+    font-weight: 700;
+    color: var(--rosa);
+    font-size: clamp(2.8rem, 7vw, 5rem);
+    line-height: 1;
+    margin: 24px 0 10px;
+}
+.cabecera-galeria p {
+    margin: 0 0 25px;
+}
+.filtros {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.filtros a {
+    border: 1px solid var(--rosa);
+    padding: 9px 15px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+.filtros a:hover {
+    background: var(--rosa);
+    color: var(--azul);
+}
+.contenido-galeria {
+    padding-bottom: 48px;
+}
+.categoria {
+    padding: 42px 0 12px;
+    scroll-margin-top: 20px;
+}
+.categoria h2 {
+    color: var(--vino);
+    font-family: var(--fuente);
+    font-weight: 700;
+    font-size: clamp(1.9rem, 4vw, 2.8rem);
+    margin: 0 0 24px;
+}
+.categoria:target h2 {
+    text-decoration: underline;
+    text-decoration-color: var(--rosa);
+    text-underline-offset: 7px;
+}
+/* Las tarjetas pasan a otra fila si no caben */
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.proyecto {
+    flex: 0 1 calc((100% - 40px) / 3);
+    max-width: calc((100% - 40px) / 3);
+    border: 1px solid var(--vino);
+    border-radius: 18px;
+    overflow: hidden;
+    background: var(--crema);
+}
+.obra {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    background: var(--rosa);
+    padding: 12px;
+}
+.obra img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform .2s ease;
+}
+.obra:hover img {
+    transform: scale(1.025);
+}
+.proyecto video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16/9;
+    background: var(--azul);
+}
+.detalle {
+    padding: 18px;
+}
+.detalle h3 {
+    margin: 0 0 10px;
+    color: var(--vino);
+}
+.detalle p {
+    margin: 0;
+    line-height: 1.5;
+    font-size: 1rem;
+}
+/* Ajustes para tabletas y pantallas más pequeñas */
+@media (max-width: 900px) {
+    .presentacion {
+        gap: 20px;
+    }
+    .carpeta {
+        flex-basis: 40%;
+    }
+    .carpeta:nth-child(even) {
+        margin-top: 35px;
+    }
+    .proyecto {
+        flex-basis: calc((100% - 20px) / 2);
+        max-width: calc((100% - 20px) / 2);
+    }
+}
+/* En celular dejo una sola columna en la galería */
+@media (max-width: 620px) {
+    html {
+        scroll-padding-top: 125px;
+    }
+    .navegacion {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .menu {
+        justify-content: center;
+        gap: 8px 16px;
+    }
+    .menu a {
+        font-size: .84rem;
+    }
+    .perfil {
+        padding: 35px 0;
+    }
+    .presentacion {
+        flex-direction: column;
+    }
+    .foto-perfil {
+        max-width: 380px;
+    }
+    .habilidades {
+        padding: 24px 20px;
+    }
+    .trabajos {
+        background-size: 70px 100%;
+        padding-bottom: 42px;
+    }
+    .carpetas {
+        gap: 16px;
+    }
+    .carpeta {
+        max-width: 46%;
+    }
+    .carpeta:nth-child(even) {
+        margin-top: 24px;
+    }
+    .carpeta span {
+        padding: 3px 9px;
+    }
+    .proyecto {
+        max-width: 100%;
+        flex-basis: 100%;
+    }
+    .obra {
+        height: 330px;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+    .carpeta, .obra img {
+        transition: none;
+    }
+}
+
+/* Marco la página que está abierta en el menú */
+.menu a[aria-current="page"] {
+    color: var(--rosa);
+    text-decoration: underline;
+}
+#trabajos {
+    scroll-margin-top: 15px;
+}
+.pie .avatar {
+    width: 155px;
+}
+.biografia h2 {
+    margin: 0 0 12px;
+    color: var(--vino);
+    font-size: 2rem;
+}
+
+/* Dos columnas para la información y el aside */
+.dos-columnas {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+.informacion {
+    padding: 40px 0 55px;
+}
+.contenido {
+    flex: 2 1 0;
+    min-width: 0;
+}
+.lateral {
+    flex: 1 1 0;
+    min-width: 0;
+    background: var(--rosa);
+    border: 1px solid var(--vino);
+    padding: 24px;
+    border-radius: 20px;
+}
+.informacion h2, .informacion h3 {
+    color: var(--vino);
+}
+.informacion h2:first-child {
+    margin-top: 0;
+}
+.lateral img {
+    width: 100%;
+    border-radius: 12px;
+}
+.datos {
+    font-style: normal;
+    overflow-wrap: anywhere;
+}
+.redes {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+.boton {
+    display: inline-block;
+    background: var(--vino);
+    color: var(--crema);
+    padding: 11px 20px;
+    border: 1px solid var(--vino);
+    border-radius: 24px;
+    text-decoration: none;
+    margin-top: 10px;
+    font-weight: bold;
+}
+.boton:hover {
+    background: var(--rosa);
+    color: var(--vino);
+}
+
+/* Tabla de servicios, con las filas alternadas para que sea más fácil leer */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+th, td {
+    border: 1px solid var(--vino);
+    padding: 12px;
+    text-align: left;
+}
+th {
+    background: var(--vino);
+    color: var(--crema);
+}
+tbody tr:nth-child(even) {
+    background: var(--rosa);
+}
+
+/* En celular el aside pasa debajo del contenido */
+@media (max-width: 700px) {
+    .dos-columnas {
+        flex-direction: column;
+    }
+    .contenido, .lateral {
+        width: 100%;
+    }
+    th, td {
+        padding: 8px;
+    }
+}

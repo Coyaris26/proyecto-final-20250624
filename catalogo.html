@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyectos | Coyaris Peña</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <!-- Menú que se repite en las cuatro páginas -->
+    <header class="barra">
+        <nav class="navegacion contenedor" aria-label="Menú principal">
+            <a class="marca" href="index.html">Coyaris Peña</a>
+            <div class="menu">
+                <a href="index.html">Inicio</a>
+                <a href="nosotros.html">Sobre mí</a>
+                <a href="catalogo.html" aria-current="page">Proyectos</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+        </nav>
+    </header>
+    <main class="catalogo">
+     <!-- Encabezado y enlaces para ir a cada categoría -->
+     <section class="cabecera-galeria">
+      <div class="contenedor">
+       <a href="index.html#trabajos">
+        &larr; Volver a las carpetas
+       </a>
+       <h1>
+        Mis proyectos
+       </h1>
+       <p>
+        Dise&ntilde;o, fotograf&iacute;a y producci&oacute;n audiovisual.
+       </p>
+       <nav aria-label="Categor&iacute;as" class="filtros">
+        <a href="#identidad-visual">
+         Identidad visual
+        </a>
+        <a href="#audiovisual">
+         Audiovisual
+        </a>
+        <a href="#diseno-grafico">
+         Dise&ntilde;o gr&aacute;fico
+        </a>
+        <a href="#fotografia">
+         Fotograf&iacute;a
+        </a>
+       </nav>
+      </div>
+     </section>
+     <div class="contenedor contenido-galeria">
+      <!-- Proyectos de Identidad visual; las tarjetas se acomodan con Flexbox -->
+      <section class="categoria" id="identidad-visual">
+       <h2>
+        Identidad visual
+       </h2>
+       <div class="galeria">
+        <article class="proyecto">
+         <a aria-label="Ver imagen completa de DANA &middot; Identidad visual" class="obra" href="img/dana-identidad.webp" rel="noopener" target="_blank">
+          <img alt="DANA &middot; Identidad visual" loading="lazy" src="img/dana-identidad.webp"/>
+         </a>
+         <div class="detalle">
+          <h3>
+           DANA &middot; Identidad visual
+          </h3>
+          <p>
+           Identidad que re&uacute;ne moda, eventos y detalles artesanales bajo el concepto &laquo;Crear, para ti&raquo;.
+          </p>
+         </div>
+        </article>
+        <article class="proyecto">
+         <a aria-label="Ver imagen completa de DANA &middot; Aplicaciones" class="obra" href="img/dana-aplicaciones.webp" rel="noopener" target="_blank">
+          <img alt="DANA &middot; Aplicaciones" loading="lazy" src="img/dana-aplicaciones.webp"/>
+         </a>
+         <div class="detalle">
+          <h3>
+           DANA &middot; Aplicaciones
+          </h3>
+          <p>
+           Aplicaciones de la marca en etiquetas, empaques y espacios.
+          </p>
+         </div>
+        </article>
+        <article class="proyecto">
+         <a aria-label="Ver imagen completa de Tidy &middot; Aplicaci&oacute;n m&oacute;vil" class="obra" href="img/tidy.webp" rel="noopener" target="_blank">
+          <img alt="Tidy &middot; Aplicaci&oacute;n m&oacute;vil" loading="lazy" src="img/tidy.webp"/>
+         </a>
+         <div class="detalle">
+          <h3>
+           Tidy &middot; Aplicaci&oacute;n m&oacute;vil
+          </h3>
+          <p>
+           Identidad de una aplicaci&oacute;n de gesti&oacute;n de tareas: logotipo, mascota, paleta e interfaz.
+          </p>
+         </div>
+        </article>
+        <article class="proyecto">
+         <a aria-label="Ver imagen completa de Muchachita &middot; Dise&ntilde;o editorial" class="obra" href="img/muchachita.webp" rel="noopener" target="_blank">
+          <img alt="Muchachita &middot; Dise&ntilde;o editorial" loading="lazy" src="img/muchachita.webp"/>
+         </a>
+         <div class="detalle">
+          <h3>
+           Muchachita &middot; Dise&ntilde;o editorial
+          </h3>
+          <p>
+           Revista acad&eacute;mica sobre cultura, identidad y experiencias femeninas, con referencias a la est&eacute;tica de los a&ntilde;os 2000.
+          </p>
+         </div>
+        </article>
+       </div>
+      </section>
+      <!-- Proyectos de Audiovisual; las tarjetas se acomodan con Flexbox -->
+      <section class="categoria" id="audiovisual">
+       <h2>
+        Audiovisual
+       </h2>
+       <div class="galeria">
+        <article class="proyecto">
+         <video controls="" poster="img/talent-empleos-portada.webp" preload="none">
+          <source src="video/talent-empleos.mp4" type="video/mp4"/>
+          Tu navegador no puede reproducir este video.
+         </video>
+         <div class="detalle">
+          <h3>
+           Talent Empleos
+          </h3>
+          <p>
+           Video institucional para presentar la empresa y sus servicios; guion, locuci&oacute;n, edici&oacute;n y animaci&oacute;n gr&aacute;fica.
+          </p>
+         </div>
+        </article>
+        <article class="proyecto">
+         <video controls="" poster="img/donde-estes-portada.webp" preload="none">
+          <source src="video/donde-estes.mp4" type="video/mp4"/>
+          Tu navegador no puede reproducir este video.
+         </video>
+         <div class="detalle">
+          <h3>
+           Donde Est&eacute;s &ndash; Oreo
+          </h3>
+          <p>
+           Cortometraje publicitario que explora el v&iacute;nculo entre la memoria, el afecto familiar y el producto.
+          </p>
+         </div>
+        </article>
+       </div>
+      </section>
+      <!-- Proyectos de Diseño gráfico; las tarjetas se acomodan con Flexbox -->
+      <section class="categoria" id="diseno-grafico">
+       <h2>
+        Dise&ntilde;o gr&aacute;fico
+       </h2>
+       <div class="galeria">
+        <article class="proyecto">
+         <a aria-label="Ver imagen completa de Target Get Away" class="obra" href="img/target-get-away.webp" rel="noopener" target="_blank">
+          <img alt="Target Get Away" loading="lazy" src="img/target-get-away.webp"/>
+         </a>
+         <div class="detalle">
+          <h3>
+           Target Get Away
+          </h3>
+          <p>
+           Folleto corporativo y maquetaci&oacute;n de un itinerario navide&ntilde;o.
+          </p>
+         </div>
+        </article>
+        <article class="proyecto">
+         <a aria-label="Ver imagen completa de Iconos Flat" class="obra" href="img/iconos.webp" rel="noopener" target="_blank">
+          <img alt="Iconos Flat" loading="lazy" src="img/iconos.webp"/>
+         </a>
+         <div class="detalle">
+          <h3>
+           Iconos Flat
+          </h3>
+          <p>
+           Iconograf&iacute;a vectorial de formas geom&eacute;tricas, colores planos y sombras longitudinales.
+          </p>
+         </div>
+        </article>
+        <article class="proyecto">
+         <a aria-label="Ver imagen completa de Afro Love" class="obra" href="img/afro-love.webp" rel="noopener" target="_blank">
+          <img alt="Afro Love" loading="lazy" src="img/afro-love.webp"/>
+         </a>
+         <div class="detalle">
+          <h3>
+           Afro Love
+          </h3>
+          <p>
+           Pieza publicitaria bajo el concepto &laquo;Ama tus ra&iacute;ces&raquo;.
+          </p>
+         </div>
+        </article>
+        <article class="proyecto">
+         <a aria-label="Ver imagen completa de Smirnoff" class="obra" href="img/smirnoff.webp" rel="noopener" target="_blank">
+          <img alt="Smirnoff" loading="lazy" src="img/smirnoff.webp"/>
+         </a>
+         <div class="detalle">
+          <h3>
+           Smirnoff
+          </h3>
+          <p>
+           Composici&oacute;n publicitaria mediante edici&oacute;n y manipulaci&oacute;n digital.
+          </p>
+         </div>
+        </article>
+        <article class="proyecto">
+         <a aria-label="Ver imagen completa de Head &amp; Shoulders" class="obra" href="img/head-shoulders.webp" rel="noopener" target="_blank">
+          <img alt="Head &amp; Shoulders" loading="lazy" src="img/head-shoulders.webp"/>
+         </a>
+         <div class="detalle">
+          <h3>
+           Head &amp; Shoulders
+          </h3>
+          <p>
+           Fotomontaje de producto y elementos naturales para comunicar frescura.
+          </p>
+         </div>
+        </article>
+        <article class="proyecto">
+         <a aria-label="Ver imagen completa de Apple" class="obra" href="img/apple.webp" rel="noopener" target="_blank">
+          <img alt="Apple" loading="lazy" src="img/apple.webp"/>
+         </a>
+         <div class="detalle">
+          <h3>
+           Apple
+          </h3>
+          <p>
+           Composici&oacute;n de producto mediante iluminaci&oacute;n, contraste y profundidad.
+          </p>
+         </div>
+        </article>
+        <article class="proyecto">
+         <a aria-label="Ver imagen completa de Stand Up Comedy" class="obra" href="img/stand-up.webp" rel="noopener" target="_blank">
+          <img alt="Stand Up Comedy" loading="lazy" src="img/stand-up.webp"/>
+         </a>
+         <div class="detalle">
+          <h3>
+           Stand Up Comedy
+          </h3>
+          <p>
+           Met&aacute;fora visual sobre el stand-up comedy infantil.
+          </p>
+         </div>
+        </article>
+        <article class="proyecto">
+         <a aria-label="Ver imagen completa de Jurassic Park" class="obra" href="img/jurassic.webp" rel="noopener" target="_blank">
+          <img alt="Jurassic Park" loading="lazy" src="img/jurassic.webp"/>
+         </a>
+         <div class="detalle">
+          <h3>
+           Jurassic Park
+          </h3>
+          <p>
+           Sistema gr&aacute;fico modular inspirado en el lenguaje visual de Keith Haring.
+          </p>
+         </div>
+        </article>
+        <article class="proyecto">
+         <a aria-label="Ver imagen completa de Colorina Makeup Studio" class="obra" href="img/colorina.webp" rel="noopener" target="_blank">
+          <img alt="Colorina Makeup Studio" loading="lazy" src="img/colorina.webp"/>
+         </a>
+         <div class="detalle">
+          <h3>
+           Colorina Makeup Studio
+          </h3>
+          <p>
+           Composici&oacute;n con recursos 3D y fotomontaje.
+          </p>
+         </div>
+        </article>
+        <article class="proyecto">
+         <a aria-label="Ver imagen completa de Target Talent Group &middot; Pieza 1" class="obra" href="img/target-1.webp" rel="noopener" target="_blank">
+          <img alt="Target Talent Group &middot; Pieza 1" loading="lazy" src="img/target-1.webp"/>
+         </a>
+         <div class="detalle">
+          <h3>
+           Target Talent Group &middot; Pieza 1
+          </h3>
+          <p>
+           Dise&ntilde;o gr&aacute;fico corporativo mediante recursos vectoriales y composici&oacute;n tipogr&aacute;fica.
+          </p>
+         </div>
+        </article>
+        <article class="proyecto">
+         <a aria-label="Ver imagen completa de Target Talent Group &middot; Pieza 2" class="obra" href="img/target-2.webp" rel="noopener" target="_blank">
+          <img alt="Target Talent Group &middot; Pieza 2" loading="lazy" src="img/target-2.webp"/>
+         </a>
+         <div class="detalle">
+          <h3>
+           Target Talent Group &middot; Pieza 2
+          </h3>
+          <p>
+           Dise&ntilde;o gr&aacute;fico corporativo mediante recursos vectoriales y composici&oacute;n tipogr&aacute;fica.
+          </p>
+         </div>
+        </article>
+        <article class="proyecto">
+         <a aria-label="Ver imagen completa de Target Talent Group &middot; Pieza 3" class="obra" href="img/target-3.webp" rel="noopener" target="_blank">
+          <img alt="Target Talent Group &middot; Pieza 3" loading="lazy" src="img/target-3.webp"/>
+         </a>
+         <div class="detalle">
+          <h3>
+           Target Talent Group &middot; Pieza 3
+          </h3>
+          <p>
+           Dise&ntilde;o gr&aacute;fico corporativo mediante recursos vectoriales y composici&oacute;n tipogr&aacute;fica.
+          </p>
+         </div>
+        </article>
+        <article class="proyecto">
+         <a aria-label="Ver imagen completa de Target Talent Group &middot; Pieza 4" class="obra" href="img/target-4.webp" rel="noopener" target="_blank">
+          <img alt="Target Talent Group &middot; Pieza 4" loading="lazy" src="img/target-4.webp"/>
+         </a>
+         <div class="detalle">
+          <h3>
+           Target Talent Group &middot; Pieza 4
+          </h3>
+          <p>
+           Dise&ntilde;o gr&aacute;fico corporativo mediante recursos vectoriales y composici&oacute;n tipogr&aacute;fica.
+          </p>
+         </div>
+        </article>
+       </div>
+      </section>
+      <!-- Proyectos de Fotografía; las tarjetas se acomodan con Flexbox -->
+      <section class="categoria" id="fotografia">
+       <h2>
+        Fotograf&iacute;a
+       </h2>
+       <div class="galeria">
+        <article class="proyecto">
+         <a aria-label="Ver imagen completa de CYMA &middot; Anillo" class="obra" href="img/anillo.webp" rel="noopener" target="_blank">
+          <img alt="CYMA &middot; Anillo" loading="lazy" src="img/anillo.webp"/>
+         </a>
+         <div class="detalle">
+          <h3>
+           CYMA &middot; Anillo
+          </h3>
+          <p>
+           Fotograf&iacute;a publicitaria de accesorios.
+          </p>
+         </div>
+        </article>
+        <article class="proyecto">
+         <a aria-label="Ver imagen completa de CYMA &middot; Cartera" class="obra" href="img/cartera.webp" rel="noopener" target="_blank">
+          <img alt="CYMA &middot; Cartera" loading="lazy" src="img/cartera.webp"/>
+         </a>
+         <div class="detalle">
+          <h3>
+           CYMA &middot; Cartera
+          </h3>
+          <p>
+           Fotograf&iacute;a de producto y tratamiento de la iluminaci&oacute;n.
+          </p>
+         </div>
+        </article>
+        <article class="proyecto">
+         <a aria-label="Ver imagen completa de CYMA &middot; Collar" class="obra" href="img/collar.webp" rel="noopener" target="_blank">
+          <img alt="CYMA &middot; Collar" loading="lazy" src="img/collar.webp"/>
+         </a>
+         <div class="detalle">
+          <h3>
+           CYMA &middot; Collar
+          </h3>
+          <p>
+           Fotograf&iacute;a de joyer&iacute;a y detalle.
+          </p>
+         </div>
+        </article>
+        <article class="proyecto">
+         <a aria-label="Ver imagen completa de Retrato" class="obra" href="img/retrato.webp" rel="noopener" target="_blank">
+          <img alt="Retrato" loading="lazy" src="img/retrato.webp"/>
+         </a>
+         <div class="detalle">
+          <h3>
+           Retrato
+          </h3>
+          <p>
+           Exploraci&oacute;n de poses, encuadre e iluminaci&oacute;n.
+          </p>
+         </div>
+        </article>
+        <article class="proyecto">
+         <a aria-label="Ver imagen completa de Retrato &middot; Vestido verde" class="obra" href="img/retrato-verde.webp" rel="noopener" target="_blank">
+          <img alt="Retrato &middot; Vestido verde" loading="lazy" src="img/retrato-verde.webp"/>
+         </a>
+         <div class="detalle">
+          <h3>
+           Retrato &middot; Vestido verde
+          </h3>
+          <p>
+           Retrato con atenci&oacute;n a la luz y la expresi&oacute;n.
+          </p>
+         </div>
+        </article>
+        <article class="proyecto">
+         <a aria-label="Ver imagen completa de Fotograf&iacute;a de pareja" class="obra" href="img/pareja.webp" rel="noopener" target="_blank">
+          <img alt="Fotograf&iacute;a de pareja" loading="lazy" src="img/pareja.webp"/>
+         </a>
+         <div class="detalle">
+          <h3>
+           Fotograf&iacute;a de pareja
+          </h3>
+          <p>
+           Interacci&oacute;n espont&aacute;nea y luz natural.
+          </p>
+         </div>
+        </article>
+        <article class="proyecto">
+         <a aria-label="Ver imagen completa de Fotograf&iacute;a de pareja &middot; Detalle" class="obra" href="img/manos.webp" rel="noopener" target="_blank">
+          <img alt="Fotograf&iacute;a de pareja &middot; Detalle" loading="lazy" src="img/manos.webp"/>
+         </a>
+         <div class="detalle">
+          <h3>
+           Fotograf&iacute;a de pareja &middot; Detalle
+          </h3>
+          <p>
+           Plano de detalle de la interacci&oacute;n de la pareja.
+          </p>
+         </div>
+        </article>
+        <article class="proyecto">
+         <a aria-label="Ver imagen completa de Fotograf&iacute;a editorial" class="obra" href="img/editorial.webp" rel="noopener" target="_blank">
+          <img alt="Fotograf&iacute;a editorial" loading="lazy" src="img/editorial.webp"/>
+         </a>
+         <div class="detalle">
+          <h3>
+           Fotograf&iacute;a editorial
+          </h3>
+          <p>
+           Retrato de inspiraci&oacute;n vintage.
+          </p>
+         </div>
+        </article>
+        <article class="proyecto">
+         <a aria-label="Ver imagen completa de Fotograf&iacute;a de cosm&eacute;tica" class="obra" href="img/maquillaje.webp" rel="noopener" target="_blank">
+          <img alt="Fotograf&iacute;a de cosm&eacute;tica" loading="lazy" src="img/maquillaje.webp"/>
+         </a>
+         <div class="detalle">
+          <h3>
+           Fotograf&iacute;a de cosm&eacute;tica
+          </h3>
+          <p>
+           Composici&oacute;n de paletas y muestras de maquillaje.
+          </p>
+         </div>
+        </article>
+        <article class="proyecto">
+         <a aria-label="Ver imagen completa de Fotograf&iacute;a de perfume" class="obra" href="img/perfume.webp" rel="noopener" target="_blank">
+          <img alt="Fotograf&iacute;a de perfume" loading="lazy" src="img/perfume.webp"/>
+         </a>
+         <div class="detalle">
+          <h3>
+           Fotograf&iacute;a de perfume
+          </h3>
+          <p>
+           Fotograf&iacute;a de producto con iluminaci&oacute;n azul.
+          </p>
+         </div>
+        </article>
+       </div>
+      </section>
+     </div>
+    </main>
+    <!-- Pie de página igual en todo el sitio -->
+    <footer class="pie">
+        <img class="avatar" src="img/avatar-abiertos.png" alt="Ilustración de Coyaris">
+        <h2>¡Adóptame para tu equipo!</h2>
+        <address>
+            <a href="mailto:Coyariscrea@gmail.com">Coyariscrea@gmail.com</a>
+            <a href="tel:+18499194295">849-919-4295</a>
+        </address>
+        <p>© 2026 Coyaris Peña</p>
+    </footer>
+</body>
+</html>
