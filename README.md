@@ -2,7 +2,7 @@
 
 **Estudiante:** Francisca Peña  
 **Matrícula:** 20250624  
-**Grupo:** TMM-201  
+**Grupo:** SDE-4  
 **Tema:** Portafolio profesional  
 **Opción de maquetación:** B (Solo Flexbox)
 
