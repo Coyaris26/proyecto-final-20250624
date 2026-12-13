@@ -5,20 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Inicio | Coyaris Peña</title>
     <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/inicio-capas.css?v=f97c802293">
+    <link rel="preload" href="fonts/source-sans-3/SourceSans3-Roman.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/tipografia.css?v=e3fa51e1d7">
 </head>
-<body>
+<body class="inicio-paralaje">
     <!-- Menú que se repite en las cuatro páginas -->
-    <header class="barra">
-        <nav class="navegacion contenedor" aria-label="Menú principal">
-            <a class="marca" href="index.html">Coyaris Peña</a>
-            <div class="menu">
-                <a href="index.html" aria-current="page">Inicio</a>
-                <a href="nosotros.html">Sobre mí</a>
-                <a href="catalogo.html">Proyectos</a>
-                <a href="contacto.html">Contacto</a>
-            </div>
-        </nav>
-    </header>
     <main>
         <!-- Portada con el diseño que hice en Illustrator -->
         <section class="portada" aria-label="Portafolio multimedia">
@@ -26,7 +18,10 @@
             <img src="img/portada.webp" alt="Portafolio, composición tipográfica rosada y vino sobre fondo azul oscuro">
         </section>
         <!-- Mi presentación y las herramientas que utilizo -->
-        <section id="perfil" class="perfil">
+        <section id="perfil" class="perfil inicio-capas">
+            <div class="capa-inicio capa-inicio-vino" aria-hidden="true"></div>
+            <div class="capa-inicio capa-inicio-crema" aria-hidden="true"></div>
+            <div class="panel-inicio-rosa">
             <div class="contenedor presentacion">
                 <div class="foto-perfil">
                     
@@ -53,6 +48,7 @@
                         </div>
                     </div>
                 </div>
+            </div>
             </div>
         </section>
         <!-- Cada carpeta lleva a una categoría de la galería -->

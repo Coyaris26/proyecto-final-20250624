@@ -4,463 +4,271 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Proyectos | Coyaris Peña</title>
-    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="icon" href="img/cursor.png">
+    <link rel="stylesheet" href="css/estilos.css?v=0cd18695e8">
+    <link rel="preload" href="fonts/source-sans-3/SourceSans3-Roman.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/tipografia.css?v=e3fa51e1d7">
 </head>
-<body>
+<body class="editorial">
+    <a class="saltar-interior salto-indice" href="#contenido">Saltar al contenido</a>
+<a class="saltar-interior salto-carpeta salto-identidad-visual" href="#identidad-visual">Saltar al contenido de Identidad visual</a>
+<a class="saltar-interior salto-carpeta salto-audiovisual" href="#audiovisual">Saltar al contenido de Audiovisual</a>
+<a class="saltar-interior salto-carpeta salto-diseno-grafico" href="#diseno-grafico">Saltar al contenido de Diseño gráfico</a>
+<a class="saltar-interior salto-carpeta salto-fotografia" href="#fotografia">Saltar al contenido de Fotografía</a>
     <!-- Menú que se repite en las cuatro páginas -->
-    <header class="barra">
-        <nav class="navegacion contenedor" aria-label="Menú principal">
-            <a class="marca" href="index.html">Coyaris Peña</a>
-            <div class="menu">
-                <a href="index.html">Inicio</a>
-                <a href="nosotros.html">Sobre mí</a>
-                <a href="catalogo.html" aria-current="page">Proyectos</a>
-                <a href="contacto.html">Contacto</a>
-            </div>
-        </nav>
-    </header>
-    <main class="catalogo">
-     <!-- Encabezado y enlaces para ir a cada categoría -->
-     <section class="cabecera-galeria">
-      <div class="contenedor">
-       <a href="index.html#trabajos">
-        &larr; Volver a las carpetas
-       </a>
-       <h1>
-        Mis proyectos
-       </h1>
-       <p>
-        Dise&ntilde;o, fotograf&iacute;a y producci&oacute;n audiovisual.
-       </p>
-       <nav aria-label="Categor&iacute;as" class="filtros">
-        <a href="#identidad-visual">
-         Identidad visual
-        </a>
-        <a href="#audiovisual">
-         Audiovisual
-        </a>
-        <a href="#diseno-grafico">
-         Dise&ntilde;o gr&aacute;fico
-        </a>
-        <a href="#fotografia">
-         Fotograf&iacute;a
-        </a>
-       </nav>
-      </div>
-     </section>
-     <div class="contenedor contenido-galeria">
-      <!-- Proyectos de Identidad visual; las tarjetas se acomodan con Flexbox -->
-      <section class="categoria" id="identidad-visual">
-       <h2>
-        Identidad visual
-       </h2>
-       <div class="galeria">
-        <article class="proyecto">
-         <a aria-label="Ver imagen completa de DANA &middot; Identidad visual" class="obra" href="img/dana-identidad.webp" rel="noopener" target="_blank">
-          <img alt="DANA &middot; Identidad visual" loading="lazy" src="img/dana-identidad.webp"/>
-         </a>
-         <div class="detalle">
-          <h3>
-           DANA &middot; Identidad visual
-          </h3>
-          <p>
-           Identidad que re&uacute;ne moda, eventos y detalles artesanales bajo el concepto &laquo;Crear, para ti&raquo;.
-          </p>
-         </div>
-        </article>
-        <article class="proyecto">
-         <a aria-label="Ver imagen completa de DANA &middot; Aplicaciones" class="obra" href="img/dana-aplicaciones.webp" rel="noopener" target="_blank">
-          <img alt="DANA &middot; Aplicaciones" loading="lazy" src="img/dana-aplicaciones.webp"/>
-         </a>
-         <div class="detalle">
-          <h3>
-           DANA &middot; Aplicaciones
-          </h3>
-          <p>
-           Aplicaciones de la marca en etiquetas, empaques y espacios.
-          </p>
-         </div>
-        </article>
-        <article class="proyecto">
-         <a aria-label="Ver imagen completa de Tidy &middot; Aplicaci&oacute;n m&oacute;vil" class="obra" href="img/tidy.webp" rel="noopener" target="_blank">
-          <img alt="Tidy &middot; Aplicaci&oacute;n m&oacute;vil" loading="lazy" src="img/tidy.webp"/>
-         </a>
-         <div class="detalle">
-          <h3>
-           Tidy &middot; Aplicaci&oacute;n m&oacute;vil
-          </h3>
-          <p>
-           Identidad de una aplicaci&oacute;n de gesti&oacute;n de tareas: logotipo, mascota, paleta e interfaz.
-          </p>
-         </div>
-        </article>
-        <article class="proyecto">
-         <a aria-label="Ver imagen completa de Muchachita &middot; Dise&ntilde;o editorial" class="obra" href="img/muchachita.webp" rel="noopener" target="_blank">
-          <img alt="Muchachita &middot; Dise&ntilde;o editorial" loading="lazy" src="img/muchachita.webp"/>
-         </a>
-         <div class="detalle">
-          <h3>
-           Muchachita &middot; Dise&ntilde;o editorial
-          </h3>
-          <p>
-           Revista acad&eacute;mica sobre cultura, identidad y experiencias femeninas, con referencias a la est&eacute;tica de los a&ntilde;os 2000.
-          </p>
-         </div>
-        </article>
-       </div>
-      </section>
-      <!-- Proyectos de Audiovisual; las tarjetas se acomodan con Flexbox -->
-      <section class="categoria" id="audiovisual">
-       <h2>
-        Audiovisual
-       </h2>
-       <div class="galeria">
-        <article class="proyecto">
-         <video controls="" poster="img/talent-empleos-portada.webp" preload="none">
-          <source src="video/talent-empleos.mp4" type="video/mp4"/>
-          Tu navegador no puede reproducir este video.
-         </video>
-         <div class="detalle">
-          <h3>
-           Talent Empleos
-          </h3>
-          <p>
-           Video institucional para presentar la empresa y sus servicios; guion, locuci&oacute;n, edici&oacute;n y animaci&oacute;n gr&aacute;fica.
-          </p>
-         </div>
-        </article>
-        <article class="proyecto">
-         <video controls="" poster="img/donde-estes-portada.webp" preload="none">
-          <source src="video/donde-estes.mp4" type="video/mp4"/>
-          Tu navegador no puede reproducir este video.
-         </video>
-         <div class="detalle">
-          <h3>
-           Donde Est&eacute;s &ndash; Oreo
-          </h3>
-          <p>
-           Cortometraje publicitario que explora el v&iacute;nculo entre la memoria, el afecto familiar y el producto.
-          </p>
-         </div>
-        </article>
-       </div>
-      </section>
-      <!-- Proyectos de Diseño gráfico; las tarjetas se acomodan con Flexbox -->
-      <section class="categoria" id="diseno-grafico">
-       <h2>
-        Dise&ntilde;o gr&aacute;fico
-       </h2>
-       <div class="galeria">
-        <article class="proyecto">
-         <a aria-label="Ver imagen completa de Target Get Away" class="obra" href="img/target-get-away.webp" rel="noopener" target="_blank">
-          <img alt="Target Get Away" loading="lazy" src="img/target-get-away.webp"/>
-         </a>
-         <div class="detalle">
-          <h3>
-           Target Get Away
-          </h3>
-          <p>
-           Folleto corporativo y maquetaci&oacute;n de un itinerario navide&ntilde;o.
-          </p>
-         </div>
-        </article>
-        <article class="proyecto">
-         <a aria-label="Ver imagen completa de Iconos Flat" class="obra" href="img/iconos.webp" rel="noopener" target="_blank">
-          <img alt="Iconos Flat" loading="lazy" src="img/iconos.webp"/>
-         </a>
-         <div class="detalle">
-          <h3>
-           Iconos Flat
-          </h3>
-          <p>
-           Iconograf&iacute;a vectorial de formas geom&eacute;tricas, colores planos y sombras longitudinales.
-          </p>
-         </div>
-        </article>
-        <article class="proyecto">
-         <a aria-label="Ver imagen completa de Afro Love" class="obra" href="img/afro-love.webp" rel="noopener" target="_blank">
-          <img alt="Afro Love" loading="lazy" src="img/afro-love.webp"/>
-         </a>
-         <div class="detalle">
-          <h3>
-           Afro Love
-          </h3>
-          <p>
-           Pieza publicitaria bajo el concepto &laquo;Ama tus ra&iacute;ces&raquo;.
-          </p>
-         </div>
-        </article>
-        <article class="proyecto">
-         <a aria-label="Ver imagen completa de Smirnoff" class="obra" href="img/smirnoff.webp" rel="noopener" target="_blank">
-          <img alt="Smirnoff" loading="lazy" src="img/smirnoff.webp"/>
-         </a>
-         <div class="detalle">
-          <h3>
-           Smirnoff
-          </h3>
-          <p>
-           Composici&oacute;n publicitaria mediante edici&oacute;n y manipulaci&oacute;n digital.
-          </p>
-         </div>
-        </article>
-        <article class="proyecto">
-         <a aria-label="Ver imagen completa de Head &amp; Shoulders" class="obra" href="img/head-shoulders.webp" rel="noopener" target="_blank">
-          <img alt="Head &amp; Shoulders" loading="lazy" src="img/head-shoulders.webp"/>
-         </a>
-         <div class="detalle">
-          <h3>
-           Head &amp; Shoulders
-          </h3>
-          <p>
-           Fotomontaje de producto y elementos naturales para comunicar frescura.
-          </p>
-         </div>
-        </article>
-        <article class="proyecto">
-         <a aria-label="Ver imagen completa de Apple" class="obra" href="img/apple.webp" rel="noopener" target="_blank">
-          <img alt="Apple" loading="lazy" src="img/apple.webp"/>
-         </a>
-         <div class="detalle">
-          <h3>
-           Apple
-          </h3>
-          <p>
-           Composici&oacute;n de producto mediante iluminaci&oacute;n, contraste y profundidad.
-          </p>
-         </div>
-        </article>
-        <article class="proyecto">
-         <a aria-label="Ver imagen completa de Stand Up Comedy" class="obra" href="img/stand-up.webp" rel="noopener" target="_blank">
-          <img alt="Stand Up Comedy" loading="lazy" src="img/stand-up.webp"/>
-         </a>
-         <div class="detalle">
-          <h3>
-           Stand Up Comedy
-          </h3>
-          <p>
-           Met&aacute;fora visual sobre el stand-up comedy infantil.
-          </p>
-         </div>
-        </article>
-        <article class="proyecto">
-         <a aria-label="Ver imagen completa de Jurassic Park" class="obra" href="img/jurassic.webp" rel="noopener" target="_blank">
-          <img alt="Jurassic Park" loading="lazy" src="img/jurassic.webp"/>
-         </a>
-         <div class="detalle">
-          <h3>
-           Jurassic Park
-          </h3>
-          <p>
-           Sistema gr&aacute;fico modular inspirado en el lenguaje visual de Keith Haring.
-          </p>
-         </div>
-        </article>
-        <article class="proyecto">
-         <a aria-label="Ver imagen completa de Colorina Makeup Studio" class="obra" href="img/colorina.webp" rel="noopener" target="_blank">
-          <img alt="Colorina Makeup Studio" loading="lazy" src="img/colorina.webp"/>
-         </a>
-         <div class="detalle">
-          <h3>
-           Colorina Makeup Studio
-          </h3>
-          <p>
-           Composici&oacute;n con recursos 3D y fotomontaje.
-          </p>
-         </div>
-        </article>
-        <article class="proyecto">
-         <a aria-label="Ver imagen completa de Target Talent Group &middot; Pieza 1" class="obra" href="img/target-1.webp" rel="noopener" target="_blank">
-          <img alt="Target Talent Group &middot; Pieza 1" loading="lazy" src="img/target-1.webp"/>
-         </a>
-         <div class="detalle">
-          <h3>
-           Target Talent Group &middot; Pieza 1
-          </h3>
-          <p>
-           Dise&ntilde;o gr&aacute;fico corporativo mediante recursos vectoriales y composici&oacute;n tipogr&aacute;fica.
-          </p>
-         </div>
-        </article>
-        <article class="proyecto">
-         <a aria-label="Ver imagen completa de Target Talent Group &middot; Pieza 2" class="obra" href="img/target-2.webp" rel="noopener" target="_blank">
-          <img alt="Target Talent Group &middot; Pieza 2" loading="lazy" src="img/target-2.webp"/>
-         </a>
-         <div class="detalle">
-          <h3>
-           Target Talent Group &middot; Pieza 2
-          </h3>
-          <p>
-           Dise&ntilde;o gr&aacute;fico corporativo mediante recursos vectoriales y composici&oacute;n tipogr&aacute;fica.
-          </p>
-         </div>
-        </article>
-        <article class="proyecto">
-         <a aria-label="Ver imagen completa de Target Talent Group &middot; Pieza 3" class="obra" href="img/target-3.webp" rel="noopener" target="_blank">
-          <img alt="Target Talent Group &middot; Pieza 3" loading="lazy" src="img/target-3.webp"/>
-         </a>
-         <div class="detalle">
-          <h3>
-           Target Talent Group &middot; Pieza 3
-          </h3>
-          <p>
-           Dise&ntilde;o gr&aacute;fico corporativo mediante recursos vectoriales y composici&oacute;n tipogr&aacute;fica.
-          </p>
-         </div>
-        </article>
-        <article class="proyecto">
-         <a aria-label="Ver imagen completa de Target Talent Group &middot; Pieza 4" class="obra" href="img/target-4.webp" rel="noopener" target="_blank">
-          <img alt="Target Talent Group &middot; Pieza 4" loading="lazy" src="img/target-4.webp"/>
-         </a>
-         <div class="detalle">
-          <h3>
-           Target Talent Group &middot; Pieza 4
-          </h3>
-          <p>
-           Dise&ntilde;o gr&aacute;fico corporativo mediante recursos vectoriales y composici&oacute;n tipogr&aacute;fica.
-          </p>
-         </div>
-        </article>
-       </div>
-      </section>
-      <!-- Proyectos de Fotografía; las tarjetas se acomodan con Flexbox -->
-      <section class="categoria" id="fotografia">
-       <h2>
-        Fotograf&iacute;a
-       </h2>
-       <div class="galeria">
-        <article class="proyecto">
-         <a aria-label="Ver imagen completa de CYMA &middot; Anillo" class="obra" href="img/anillo.webp" rel="noopener" target="_blank">
-          <img alt="CYMA &middot; Anillo" loading="lazy" src="img/anillo.webp"/>
-         </a>
-         <div class="detalle">
-          <h3>
-           CYMA &middot; Anillo
-          </h3>
-          <p>
-           Fotograf&iacute;a publicitaria de accesorios.
-          </p>
-         </div>
-        </article>
-        <article class="proyecto">
-         <a aria-label="Ver imagen completa de CYMA &middot; Cartera" class="obra" href="img/cartera.webp" rel="noopener" target="_blank">
-          <img alt="CYMA &middot; Cartera" loading="lazy" src="img/cartera.webp"/>
-         </a>
-         <div class="detalle">
-          <h3>
-           CYMA &middot; Cartera
-          </h3>
-          <p>
-           Fotograf&iacute;a de producto y tratamiento de la iluminaci&oacute;n.
-          </p>
-         </div>
-        </article>
-        <article class="proyecto">
-         <a aria-label="Ver imagen completa de CYMA &middot; Collar" class="obra" href="img/collar.webp" rel="noopener" target="_blank">
-          <img alt="CYMA &middot; Collar" loading="lazy" src="img/collar.webp"/>
-         </a>
-         <div class="detalle">
-          <h3>
-           CYMA &middot; Collar
-          </h3>
-          <p>
-           Fotograf&iacute;a de joyer&iacute;a y detalle.
-          </p>
-         </div>
-        </article>
-        <article class="proyecto">
-         <a aria-label="Ver imagen completa de Retrato" class="obra" href="img/retrato.webp" rel="noopener" target="_blank">
-          <img alt="Retrato" loading="lazy" src="img/retrato.webp"/>
-         </a>
-         <div class="detalle">
-          <h3>
-           Retrato
-          </h3>
-          <p>
-           Exploraci&oacute;n de poses, encuadre e iluminaci&oacute;n.
-          </p>
-         </div>
-        </article>
-        <article class="proyecto">
-         <a aria-label="Ver imagen completa de Retrato &middot; Vestido verde" class="obra" href="img/retrato-verde.webp" rel="noopener" target="_blank">
-          <img alt="Retrato &middot; Vestido verde" loading="lazy" src="img/retrato-verde.webp"/>
-         </a>
-         <div class="detalle">
-          <h3>
-           Retrato &middot; Vestido verde
-          </h3>
-          <p>
-           Retrato con atenci&oacute;n a la luz y la expresi&oacute;n.
-          </p>
-         </div>
-        </article>
-        <article class="proyecto">
-         <a aria-label="Ver imagen completa de Fotograf&iacute;a de pareja" class="obra" href="img/pareja.webp" rel="noopener" target="_blank">
-          <img alt="Fotograf&iacute;a de pareja" loading="lazy" src="img/pareja.webp"/>
-         </a>
-         <div class="detalle">
-          <h3>
-           Fotograf&iacute;a de pareja
-          </h3>
-          <p>
-           Interacci&oacute;n espont&aacute;nea y luz natural.
-          </p>
-         </div>
-        </article>
-        <article class="proyecto">
-         <a aria-label="Ver imagen completa de Fotograf&iacute;a de pareja &middot; Detalle" class="obra" href="img/manos.webp" rel="noopener" target="_blank">
-          <img alt="Fotograf&iacute;a de pareja &middot; Detalle" loading="lazy" src="img/manos.webp"/>
-         </a>
-         <div class="detalle">
-          <h3>
-           Fotograf&iacute;a de pareja &middot; Detalle
-          </h3>
-          <p>
-           Plano de detalle de la interacci&oacute;n de la pareja.
-          </p>
-         </div>
-        </article>
-        <article class="proyecto">
-         <a aria-label="Ver imagen completa de Fotograf&iacute;a editorial" class="obra" href="img/editorial.webp" rel="noopener" target="_blank">
-          <img alt="Fotograf&iacute;a editorial" loading="lazy" src="img/editorial.webp"/>
-         </a>
-         <div class="detalle">
-          <h3>
-           Fotograf&iacute;a editorial
-          </h3>
-          <p>
-           Retrato de inspiraci&oacute;n vintage.
-          </p>
-         </div>
-        </article>
-        <article class="proyecto">
-         <a aria-label="Ver imagen completa de Fotograf&iacute;a de cosm&eacute;tica" class="obra" href="img/maquillaje.webp" rel="noopener" target="_blank">
-          <img alt="Fotograf&iacute;a de cosm&eacute;tica" loading="lazy" src="img/maquillaje.webp"/>
-         </a>
-         <div class="detalle">
-          <h3>
-           Fotograf&iacute;a de cosm&eacute;tica
-          </h3>
-          <p>
-           Composici&oacute;n de paletas y muestras de maquillaje.
-          </p>
-         </div>
-        </article>
-        <article class="proyecto">
-         <a aria-label="Ver imagen completa de Fotograf&iacute;a de perfume" class="obra" href="img/perfume.webp" rel="noopener" target="_blank">
-          <img alt="Fotograf&iacute;a de perfume" loading="lazy" src="img/perfume.webp"/>
-         </a>
-         <div class="detalle">
-          <h3>
-           Fotograf&iacute;a de perfume
-          </h3>
-          <p>
-           Fotograf&iacute;a de producto con iluminaci&oacute;n azul.
-          </p>
-         </div>
-        </article>
-       </div>
-      </section>
-     </div>
+    <main id="contenido">
+    <!-- Encabezado y enlaces para ir a cada categoría -->
+    <section class="indice-carpetas">
+        <h1>Explora mi trabajo.</h1>
+        <p>Identidad visual, audiovisual, diseño gráfico y fotografía.</p>
+        <a href="index.html#trabajos">Abrir las carpetas ↗</a>
+    </section>
+    <!-- Proyectos de Identidad visual; las tarjetas se acomodan con Flexbox -->
+    <section class="carpeta-panel" id="identidad-visual" aria-labelledby="titulo-identidad-visual">
+        <header class="solo-lectores">
+            <h1 id="titulo-identidad-visual">Identidad visual</h1>
+        </header>
+        <div class="mosaico">
+<article class="pieza" style="--fondo-obra:#ead9cc">
+    <a class="enlace-pieza" href="proyecto-dana.html" aria-label="Abrir proyecto: DANA">
+        <img src="img/proyectos/dana-aplicaciones.webp" width="2200" height="2200" alt="DANA" class="" loading="lazy">
+    </a>
+    <input class="control-rotulo" type="checkbox" id="rotulo-h2-dana" aria-controls="texto-rotulo-h2-dana" aria-label="Ocultar o mostrar texto de DANA">
+    <div class="panel-lectura">
+        <div class="rotulo-pieza" id="texto-rotulo-h2-dana"><div><h2>DANA</h2><p>Identidad que reúne moda, eventos y detalles artesanales bajo el concepto «Crear, para ti». Aplicaciones de la marca en etiquetas, empaques y espacios.</p></div><a class="abrir-proyecto" href="proyecto-dana.html">Ver proyecto ↗</a></div>
+        <label class="alternar-rotulo" for="rotulo-h2-dana"><span class="ocultar">Ocultar texto −</span><span class="mostrar">Mostrar texto +</span></label>
+    </div>
+</article>
+<article class="pieza" style="--fondo-obra:#fff">
+    <a class="enlace-pieza" href="proyecto-tidy.html" aria-label="Abrir proyecto: Tidy">
+        <img src="img/proyectos/tidy.webp" width="2200" height="2731" alt="Tidy" class="arte-completo" loading="lazy">
+    </a>
+    <input class="control-rotulo" type="checkbox" id="rotulo-h2-tidy" aria-controls="texto-rotulo-h2-tidy" aria-label="Ocultar o mostrar texto de Tidy">
+    <div class="panel-lectura">
+        <div class="rotulo-pieza" id="texto-rotulo-h2-tidy"><div><h2>Tidy</h2><p>Identidad de una aplicación de gestión de tareas: logotipo, mascota, paleta e interfaz.</p></div><a class="abrir-proyecto" href="proyecto-tidy.html">Ver proyecto ↗</a></div>
+        <label class="alternar-rotulo" for="rotulo-h2-tidy"><span class="ocultar">Ocultar texto −</span><span class="mostrar">Mostrar texto +</span></label>
+    </div>
+</article>
+        </div>
+        <nav class="cierre-carpeta" aria-label="Regreso de la galería"><a href="index.html#trabajos">← Volver a las carpetas</a><a href="#identidad-visual">Volver arriba ↑</a></nav>
+    </section>
+    <!-- Proyectos de Audiovisual; las tarjetas se acomodan con Flexbox -->
+    <section class="carpeta-panel" id="audiovisual" aria-labelledby="titulo-audiovisual">
+        <header class="solo-lectores">
+            <h1 id="titulo-audiovisual">Audiovisual</h1>
+        </header>
+        <div class="mosaico">
+<article class="pieza" style="--fondo-obra:#000f2a">
+    <a class="enlace-pieza" href="proyecto-talent-empleos.html" aria-label="Abrir proyecto: Talent Empleos">
+        <img src="img/proyectos/talent-empleos-portada.webp" width="1920" height="1080" alt="Talent Empleos" class="" loading="lazy">
+    </a>
+    <input class="control-rotulo" type="checkbox" id="rotulo-h2-talent-empleos" aria-controls="texto-rotulo-h2-talent-empleos" aria-label="Ocultar o mostrar texto de Talent Empleos">
+    <div class="panel-lectura">
+        <div class="rotulo-pieza" id="texto-rotulo-h2-talent-empleos"><div><h2>Talent Empleos</h2><p>Video institucional para presentar la empresa y sus servicios; guion, locución, edición y animación gráfica.</p></div><a class="abrir-proyecto" href="proyecto-talent-empleos.html">Ver proyecto ↗</a></div>
+        <label class="alternar-rotulo" for="rotulo-h2-talent-empleos"><span class="ocultar">Ocultar texto −</span><span class="mostrar">Mostrar texto +</span></label>
+    </div>
+</article>
+<article class="pieza" style="--fondo-obra:#000f2a">
+    <a class="enlace-pieza" href="proyecto-donde-estes.html" aria-label="Abrir proyecto: Donde Estés — Oreo">
+        <img src="img/proyectos/donde-estes-portada.webp" width="1920" height="1080" alt="Donde Estés — Oreo" class="" loading="lazy">
+    </a>
+    <input class="control-rotulo" type="checkbox" id="rotulo-h2-donde-estes" aria-controls="texto-rotulo-h2-donde-estes" aria-label="Ocultar o mostrar texto de Donde Estés — Oreo">
+    <div class="panel-lectura">
+        <div class="rotulo-pieza" id="texto-rotulo-h2-donde-estes"><div><h2>Donde Estés — Oreo</h2><p>Cortometraje publicitario que explora el vínculo entre la memoria, el afecto familiar y el producto.</p></div><a class="abrir-proyecto" href="proyecto-donde-estes.html">Ver proyecto ↗</a></div>
+        <label class="alternar-rotulo" for="rotulo-h2-donde-estes"><span class="ocultar">Ocultar texto −</span><span class="mostrar">Mostrar texto +</span></label>
+    </div>
+</article>
+        </div>
+        <nav class="cierre-carpeta" aria-label="Regreso de la galería"><a href="index.html#trabajos">← Volver a las carpetas</a><a href="#audiovisual">Volver arriba ↑</a></nav>
+    </section>
+    <!-- Proyectos de Diseño gráfico; las tarjetas se acomodan con Flexbox -->
+    <section class="carpeta-panel" id="diseno-grafico" aria-labelledby="titulo-diseno-grafico">
+        <header class="solo-lectores">
+            <h1 id="titulo-diseno-grafico">Diseño gráfico</h1>
+        </header>
+        <div class="mosaico">
+<article class="pieza" style="--fondo-obra:#ec008b">
+    <a class="enlace-pieza" href="proyecto-muchachita.html" aria-label="Abrir proyecto: Muchachita: Más allá del rosa">
+        <img src="img/proyectos/muchachita-portada.webp" width="2400" height="3106" alt="Muchachita: Más allá del rosa" class="" loading="lazy">
+    </a>
+    <input class="control-rotulo" type="checkbox" id="rotulo-h2-muchachita" aria-controls="texto-rotulo-h2-muchachita" aria-label="Ocultar o mostrar texto de Muchachita: Más allá del rosa">
+    <div class="panel-lectura">
+        <div class="rotulo-pieza" id="texto-rotulo-h2-muchachita"><div><h2>Muchachita: Más allá del rosa</h2><p>Revista académica sobre cultura, identidad y experiencias femeninas, con referencias a la estética de los años 2000.</p></div><a class="abrir-proyecto" href="proyecto-muchachita.html">Ver proyecto ↗</a></div>
+        <label class="alternar-rotulo" for="rotulo-h2-muchachita"><span class="ocultar">Ocultar texto −</span><span class="mostrar">Mostrar texto +</span></label>
+    </div>
+</article>
+<article class="pieza" style="--fondo-obra:#f2e8df">
+    <a class="enlace-pieza" href="proyecto-target-get-away.html" aria-label="Abrir proyecto: Target Get Away">
+        <img src="img/proyectos/target-get-away.webp" width="1448" height="1086" alt="Target Get Away" class="arte-completo" loading="lazy">
+    </a>
+    <input class="control-rotulo" type="checkbox" id="rotulo-h2-target-get-away" aria-controls="texto-rotulo-h2-target-get-away" aria-label="Ocultar o mostrar texto de Target Get Away">
+    <div class="panel-lectura">
+        <div class="rotulo-pieza" id="texto-rotulo-h2-target-get-away"><div><h2>Target Get Away</h2><p>Folleto corporativo y maquetación de un itinerario navideño.</p></div><a class="abrir-proyecto" href="proyecto-target-get-away.html">Ver proyecto ↗</a></div>
+        <label class="alternar-rotulo" for="rotulo-h2-target-get-away"><span class="ocultar">Ocultar texto −</span><span class="mostrar">Mostrar texto +</span></label>
+    </div>
+</article>
+<article class="pieza" style="--fondo-obra:#fff">
+    <a class="enlace-pieza" href="proyecto-iconos.html" aria-label="Abrir proyecto: Iconos Flat">
+        <img src="img/proyectos/iconos.webp" width="2400" height="960" alt="Iconos Flat" class="arte-completo" loading="lazy">
+    </a>
+    <input class="control-rotulo" type="checkbox" id="rotulo-h2-iconos" aria-controls="texto-rotulo-h2-iconos" aria-label="Ocultar o mostrar texto de Iconos Flat">
+    <div class="panel-lectura">
+        <div class="rotulo-pieza" id="texto-rotulo-h2-iconos"><div><h2>Iconos Flat</h2><p>Iconografía vectorial de formas geométricas, colores planos y sombras longitudinales.</p></div><a class="abrir-proyecto" href="proyecto-iconos.html">Ver proyecto ↗</a></div>
+        <label class="alternar-rotulo" for="rotulo-h2-iconos"><span class="ocultar">Ocultar texto −</span><span class="mostrar">Mostrar texto +</span></label>
+    </div>
+</article>
+<article class="pieza" style="--fondo-obra:#603a22">
+    <a class="enlace-pieza" href="proyecto-afro-love.html" aria-label="Abrir proyecto: Afro Love">
+        <img src="img/proyectos/afro-love.webp" width="1009" height="1559" alt="Afro Love" class="" loading="lazy">
+    </a>
+    <input class="control-rotulo" type="checkbox" id="rotulo-h2-afro-love" aria-controls="texto-rotulo-h2-afro-love" aria-label="Ocultar o mostrar texto de Afro Love">
+    <div class="panel-lectura">
+        <div class="rotulo-pieza" id="texto-rotulo-h2-afro-love"><div><h2>Afro Love</h2><p>Pieza publicitaria bajo el concepto «Ama tus raíces».</p></div><a class="abrir-proyecto" href="proyecto-afro-love.html">Ver proyecto ↗</a></div>
+        <label class="alternar-rotulo" for="rotulo-h2-afro-love"><span class="ocultar">Ocultar texto −</span><span class="mostrar">Mostrar texto +</span></label>
+    </div>
+</article>
+<article class="pieza" style="--fondo-obra:#09162d">
+    <a class="enlace-pieza" href="proyecto-smirnoff.html" aria-label="Abrir proyecto: Smirnoff">
+        <img src="img/proyectos/smirnoff.webp" width="1009" height="1559" alt="Smirnoff" class="" loading="lazy">
+    </a>
+    <input class="control-rotulo" type="checkbox" id="rotulo-h2-smirnoff" aria-controls="texto-rotulo-h2-smirnoff" aria-label="Ocultar o mostrar texto de Smirnoff">
+    <div class="panel-lectura">
+        <div class="rotulo-pieza" id="texto-rotulo-h2-smirnoff"><div><h2>Smirnoff</h2><p>Composición publicitaria mediante edición y manipulación digital.</p></div><a class="abrir-proyecto" href="proyecto-smirnoff.html">Ver proyecto ↗</a></div>
+        <label class="alternar-rotulo" for="rotulo-h2-smirnoff"><span class="ocultar">Ocultar texto −</span><span class="mostrar">Mostrar texto +</span></label>
+    </div>
+</article>
+<article class="pieza" style="--fondo-obra:#d4e1ed">
+    <a class="enlace-pieza" href="proyecto-head-shoulders.html" aria-label="Abrir proyecto: Head &amp; Shoulders">
+        <img src="img/proyectos/head-shoulders.webp" width="1009" height="1559" alt="Head &amp; Shoulders" class="" loading="lazy">
+    </a>
+    <input class="control-rotulo" type="checkbox" id="rotulo-h2-head-shoulders" aria-controls="texto-rotulo-h2-head-shoulders" aria-label="Ocultar o mostrar texto de Head &amp; Shoulders">
+    <div class="panel-lectura">
+        <div class="rotulo-pieza" id="texto-rotulo-h2-head-shoulders"><div><h2>Head &amp; Shoulders</h2><p>Fotomontaje de producto y elementos naturales para comunicar frescura.</p></div><a class="abrir-proyecto" href="proyecto-head-shoulders.html">Ver proyecto ↗</a></div>
+        <label class="alternar-rotulo" for="rotulo-h2-head-shoulders"><span class="ocultar">Ocultar texto −</span><span class="mostrar">Mostrar texto +</span></label>
+    </div>
+</article>
+<article class="pieza" style="--fondo-obra:#101f34">
+    <a class="enlace-pieza" href="proyecto-apple.html" aria-label="Abrir proyecto: Apple">
+        <img src="img/proyectos/apple.webp" width="1122" height="1402" alt="Apple" class="" loading="lazy">
+    </a>
+    <input class="control-rotulo" type="checkbox" id="rotulo-h2-apple" aria-controls="texto-rotulo-h2-apple" aria-label="Ocultar o mostrar texto de Apple">
+    <div class="panel-lectura">
+        <div class="rotulo-pieza" id="texto-rotulo-h2-apple"><div><h2>Apple</h2><p>Composición de producto mediante iluminación, contraste y profundidad.</p></div><a class="abrir-proyecto" href="proyecto-apple.html">Ver proyecto ↗</a></div>
+        <label class="alternar-rotulo" for="rotulo-h2-apple"><span class="ocultar">Ocultar texto −</span><span class="mostrar">Mostrar texto +</span></label>
+    </div>
+</article>
+<article class="pieza" style="--fondo-obra:#fff">
+    <a class="enlace-pieza" href="proyecto-stand-up.html" aria-label="Abrir proyecto: Stand Up Comedy">
+        <img src="img/proyectos/stand-up.webp" width="2400" height="3086" alt="Stand Up Comedy" class="arte-completo" loading="lazy">
+    </a>
+    <input class="control-rotulo" type="checkbox" id="rotulo-h2-stand-up" aria-controls="texto-rotulo-h2-stand-up" aria-label="Ocultar o mostrar texto de Stand Up Comedy">
+    <div class="panel-lectura">
+        <div class="rotulo-pieza" id="texto-rotulo-h2-stand-up"><div><h2>Stand Up Comedy</h2><p>Metáfora visual sobre el stand-up comedy infantil.</p></div><a class="abrir-proyecto" href="proyecto-stand-up.html">Ver proyecto ↗</a></div>
+        <label class="alternar-rotulo" for="rotulo-h2-stand-up"><span class="ocultar">Ocultar texto −</span><span class="mostrar">Mostrar texto +</span></label>
+    </div>
+</article>
+<article class="pieza" style="--fondo-obra:#f5b3ce">
+    <a class="enlace-pieza" href="proyecto-jurassic.html" aria-label="Abrir proyecto: Jurassic Park">
+        <img src="img/proyectos/jurassic.webp" width="2400" height="2071" alt="Jurassic Park" class="arte-completo" loading="lazy">
+    </a>
+    <input class="control-rotulo" type="checkbox" id="rotulo-h2-jurassic" aria-controls="texto-rotulo-h2-jurassic" aria-label="Ocultar o mostrar texto de Jurassic Park">
+    <div class="panel-lectura">
+        <div class="rotulo-pieza" id="texto-rotulo-h2-jurassic"><div><h2>Jurassic Park</h2><p>Sistema gráfico modular inspirado en el lenguaje visual de Keith Haring.</p></div><a class="abrir-proyecto" href="proyecto-jurassic.html">Ver proyecto ↗</a></div>
+        <label class="alternar-rotulo" for="rotulo-h2-jurassic"><span class="ocultar">Ocultar texto −</span><span class="mostrar">Mostrar texto +</span></label>
+    </div>
+</article>
+<article class="pieza" style="--fondo-obra:#8c1246">
+    <a class="enlace-pieza" href="proyecto-colorina.html" aria-label="Abrir proyecto: Colorina Makeup Studio">
+        <img src="img/proyectos/colorina.webp" width="2400" height="3106" alt="Colorina Makeup Studio" class="" loading="lazy">
+    </a>
+    <input class="control-rotulo" type="checkbox" id="rotulo-h2-colorina" aria-controls="texto-rotulo-h2-colorina" aria-label="Ocultar o mostrar texto de Colorina Makeup Studio">
+    <div class="panel-lectura">
+        <div class="rotulo-pieza" id="texto-rotulo-h2-colorina"><div><h2>Colorina Makeup Studio</h2><p>Composición con recursos 3D y fotomontaje.</p></div><a class="abrir-proyecto" href="proyecto-colorina.html">Ver proyecto ↗</a></div>
+        <label class="alternar-rotulo" for="rotulo-h2-colorina"><span class="ocultar">Ocultar texto −</span><span class="mostrar">Mostrar texto +</span></label>
+    </div>
+</article>
+<article class="pieza" style="--fondo-obra:#fff">
+    <a class="enlace-pieza" href="proyecto-target-talent-group.html" aria-label="Abrir proyecto: Target Talent Group">
+        <img src="img/proyectos/target-1.webp" width="1875" height="1875" alt="Target Talent Group" class="arte-completo" loading="lazy">
+    </a>
+    <input class="control-rotulo" type="checkbox" id="rotulo-h2-target-talent-group" aria-controls="texto-rotulo-h2-target-talent-group" aria-label="Ocultar o mostrar texto de Target Talent Group">
+    <div class="panel-lectura">
+        <div class="rotulo-pieza" id="texto-rotulo-h2-target-talent-group"><div><h2>Target Talent Group</h2><p>Serie de cuatro piezas de diseño gráfico corporativo mediante recursos vectoriales y composición tipográfica.</p></div><a class="abrir-proyecto" href="proyecto-target-talent-group.html">Ver proyecto ↗</a></div>
+        <label class="alternar-rotulo" for="rotulo-h2-target-talent-group"><span class="ocultar">Ocultar texto −</span><span class="mostrar">Mostrar texto +</span></label>
+    </div>
+</article>
+        </div>
+        <nav class="cierre-carpeta" aria-label="Regreso de la galería"><a href="index.html#trabajos">← Volver a las carpetas</a><a href="#diseno-grafico">Volver arriba ↑</a></nav>
+    </section>
+    <!-- Proyectos de Fotografía; las tarjetas se acomodan con Flexbox -->
+    <section class="carpeta-panel" id="fotografia" aria-labelledby="titulo-fotografia">
+        <header class="solo-lectores">
+            <h1 id="titulo-fotografia">Fotografía</h1>
+        </header>
+        <div class="mosaico">
+<article class="pieza" style="--fondo-obra:#472c22">
+    <a class="enlace-pieza" href="proyecto-cyma-fotografia.html" aria-label="Abrir proyecto: CYMA · Fotografía publicitaria">
+        <img src="img/proyectos/cartera.webp" width="1252" height="1585" alt="CYMA · Fotografía publicitaria" class="" loading="lazy">
+    </a>
+    <input class="control-rotulo" type="checkbox" id="rotulo-h2-cyma-fotografia" aria-controls="texto-rotulo-h2-cyma-fotografia" aria-label="Ocultar o mostrar texto de CYMA · Fotografía publicitaria">
+    <div class="panel-lectura">
+        <div class="rotulo-pieza" id="texto-rotulo-h2-cyma-fotografia"><div><h2>CYMA · Fotografía publicitaria</h2><p>Fotografía publicitaria de accesorios y joyería, con atención al detalle y al tratamiento de la iluminación.</p></div><a class="abrir-proyecto" href="proyecto-cyma-fotografia.html">Ver proyecto ↗</a></div>
+        <label class="alternar-rotulo" for="rotulo-h2-cyma-fotografia"><span class="ocultar">Ocultar texto −</span><span class="mostrar">Mostrar texto +</span></label>
+    </div>
+</article>
+<article class="pieza" style="--fondo-obra:#eaaaba">
+    <a class="enlace-pieza" href="proyecto-retrato.html" aria-label="Abrir proyecto: Retrato">
+        <img src="img/proyectos/retrato.webp" width="1122" height="1402" alt="Retrato" class="" loading="lazy">
+    </a>
+    <input class="control-rotulo" type="checkbox" id="rotulo-h2-retrato" aria-controls="texto-rotulo-h2-retrato" aria-label="Ocultar o mostrar texto de Retrato">
+    <div class="panel-lectura">
+        <div class="rotulo-pieza" id="texto-rotulo-h2-retrato"><div><h2>Retrato</h2><p>Exploración de poses, encuadre e iluminación.</p></div><a class="abrir-proyecto" href="proyecto-retrato.html">Ver proyecto ↗</a></div>
+        <label class="alternar-rotulo" for="rotulo-h2-retrato"><span class="ocultar">Ocultar texto −</span><span class="mostrar">Mostrar texto +</span></label>
+    </div>
+</article>
+<article class="pieza" style="--fondo-obra:#eaaaba">
+    <a class="enlace-pieza" href="proyecto-pareja.html" aria-label="Abrir proyecto: Fotografía de pareja">
+        <img src="img/proyectos/pareja.webp" width="1086" height="1448" alt="Fotografía de pareja" class="" loading="lazy">
+    </a>
+    <input class="control-rotulo" type="checkbox" id="rotulo-h2-pareja" aria-controls="texto-rotulo-h2-pareja" aria-label="Ocultar o mostrar texto de Fotografía de pareja">
+    <div class="panel-lectura">
+        <div class="rotulo-pieza" id="texto-rotulo-h2-pareja"><div><h2>Fotografía de pareja</h2><p>Interacción espontánea y luz natural, con un plano de detalle de la interacción de la pareja.</p></div><a class="abrir-proyecto" href="proyecto-pareja.html">Ver proyecto ↗</a></div>
+        <label class="alternar-rotulo" for="rotulo-h2-pareja"><span class="ocultar">Ocultar texto −</span><span class="mostrar">Mostrar texto +</span></label>
+    </div>
+</article>
+<article class="pieza" style="--fondo-obra:#eaaaba">
+    <a class="enlace-pieza" href="proyecto-editorial.html" aria-label="Abrir proyecto: Fotografía editorial">
+        <img src="img/proyectos/editorial.webp" width="1280" height="960" alt="Fotografía editorial" class="" loading="lazy">
+    </a>
+    <input class="control-rotulo" type="checkbox" id="rotulo-h2-editorial" aria-controls="texto-rotulo-h2-editorial" aria-label="Ocultar o mostrar texto de Fotografía editorial">
+    <div class="panel-lectura">
+        <div class="rotulo-pieza" id="texto-rotulo-h2-editorial"><div><h2>Fotografía editorial</h2><p>Retratos de inspiración vintage, con atención a la luz y la expresión.</p></div><a class="abrir-proyecto" href="proyecto-editorial.html">Ver proyecto ↗</a></div>
+        <label class="alternar-rotulo" for="rotulo-h2-editorial"><span class="ocultar">Ocultar texto −</span><span class="mostrar">Mostrar texto +</span></label>
+    </div>
+</article>
+<article class="pieza" style="--fondo-obra:#eaaaba">
+    <a class="enlace-pieza" href="proyecto-maquillaje.html" aria-label="Abrir proyecto: Fotografía de cosmética">
+        <img src="img/proyectos/maquillaje.webp" width="820" height="1229" alt="Fotografía de cosmética" class="" loading="lazy">
+    </a>
+    <input class="control-rotulo" type="checkbox" id="rotulo-h2-maquillaje" aria-controls="texto-rotulo-h2-maquillaje" aria-label="Ocultar o mostrar texto de Fotografía de cosmética">
+    <div class="panel-lectura">
+        <div class="rotulo-pieza" id="texto-rotulo-h2-maquillaje"><div><h2>Fotografía de cosmética</h2><p>Composición de paletas y muestras de maquillaje.</p></div><a class="abrir-proyecto" href="proyecto-maquillaje.html">Ver proyecto ↗</a></div>
+        <label class="alternar-rotulo" for="rotulo-h2-maquillaje"><span class="ocultar">Ocultar texto −</span><span class="mostrar">Mostrar texto +</span></label>
+    </div>
+</article>
+<article class="pieza" style="--fondo-obra:#eaaaba">
+    <a class="enlace-pieza" href="proyecto-perfume.html" aria-label="Abrir proyecto: Fotografía de perfume">
+        <img src="img/proyectos/perfume.webp" width="1024" height="1536" alt="Fotografía de perfume" class="" loading="lazy">
+    </a>
+    <input class="control-rotulo" type="checkbox" id="rotulo-h2-perfume" aria-controls="texto-rotulo-h2-perfume" aria-label="Ocultar o mostrar texto de Fotografía de perfume">
+    <div class="panel-lectura">
+        <div class="rotulo-pieza" id="texto-rotulo-h2-perfume"><div><h2>Fotografía de perfume</h2><p>Fotografía de producto con iluminación azul.</p></div><a class="abrir-proyecto" href="proyecto-perfume.html">Ver proyecto ↗</a></div>
+        <label class="alternar-rotulo" for="rotulo-h2-perfume"><span class="ocultar">Ocultar texto −</span><span class="mostrar">Mostrar texto +</span></label>
+    </div>
+</article>
+        </div>
+        <nav class="cierre-carpeta" aria-label="Regreso de la galería"><a href="index.html#trabajos">← Volver a las carpetas</a><a href="#fotografia">Volver arriba ↑</a></nav>
+    </section>
     </main>
     <!-- Pie de página igual en todo el sitio -->
     <footer class="pie">

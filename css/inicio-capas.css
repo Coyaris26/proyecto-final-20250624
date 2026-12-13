@@ -1,0 +1,118 @@
+/* La portada queda detrás; las tres carpetas suben a ritmos distintos. */
+@property --inicio-avance-crema {
+    syntax: "<length>";
+    inherits: true;
+    initial-value: 0px;
+}
+@property --inicio-avance-rosa {
+    syntax: "<length>";
+    inherits: true;
+    initial-value: 0px;
+}
+html:has(> body.inicio-paralaje) { scroll-behavior: auto; scroll-padding-top: 0; }
+.inicio-paralaje { overflow-anchor: none; }
+.inicio-paralaje main { isolation: isolate; }
+.inicio-paralaje .portada {
+    position: sticky;
+    top: 0;
+    z-index: -1;
+}
+.inicio-paralaje .perfil.inicio-capas {
+    --inicio-avance-crema: 0px;
+    --inicio-avance-rosa: 0px;
+    --inicio-reserva-rosa: 0px;
+    isolation: isolate;
+    padding: 0 0 var(--inicio-reserva-rosa);
+    border-top-color: transparent;
+    background: transparent;
+    overflow-anchor: none;
+    clip-path: inset(-30px 0 0);
+}
+.inicio-paralaje .inicio-capas::before,
+.inicio-paralaje .inicio-capas::after { content: none; }
+.inicio-paralaje .capa-inicio {
+    position: absolute;
+    left: 0;
+    right: 0;
+    pointer-events: none;
+}
+.inicio-paralaje .capa-inicio-vino {
+    top: -30px;
+    bottom: 0;
+    z-index: 0;
+    background: var(--vino);
+}
+.inicio-paralaje .capa-inicio-crema {
+    top: 0;
+    bottom: var(--inicio-avance-crema);
+    z-index: 1;
+    background: var(--crema);
+    transform: translateY(var(--inicio-avance-crema));
+}
+.inicio-paralaje .capa-inicio-crema::before {
+    content: '';
+    position: absolute;
+    top: -30px;
+    left: 10%;
+    width: 37%;
+    height: 30px;
+    border-radius: 55px 55px 0 0;
+    background: var(--crema);
+}
+.inicio-paralaje .panel-inicio-rosa {
+    position: relative;
+    z-index: 2;
+    padding: 65px 0 52px;
+    background: var(--rosa);
+    box-shadow: 0 var(--inicio-reserva-rosa) 0 var(--rosa);
+    transform: translateY(var(--inicio-avance-rosa));
+}
+.inicio-paralaje .panel-inicio-rosa::before {
+    content: '';
+    position: absolute;
+    top: -14px;
+    left: 51%;
+    width: 37%;
+    height: 14px;
+    border-radius: 35px 35px 0 0;
+    background: var(--rosa);
+}
+@keyframes capas-inicio-con-scroll {
+    from {
+        --inicio-avance-crema: 0px;
+        --inicio-avance-rosa: 0px;
+    }
+    to {
+        --inicio-avance-crema: 64px;
+        --inicio-avance-rosa: 128px;
+    }
+}
+@supports (animation-timeline: scroll(root block)) {
+    .inicio-paralaje .perfil.inicio-capas {
+        --inicio-reserva-rosa: 128px;
+        animation: capas-inicio-con-scroll 1s linear both;
+        animation-timeline: scroll(root block);
+        animation-range: 0px 560px;
+    }
+}
+@media (max-width: 620px) {
+    .inicio-paralaje .panel-inicio-rosa { padding: 35px 0; }
+    @keyframes capas-inicio-con-scroll {
+        from {
+            --inicio-avance-crema: 0px;
+            --inicio-avance-rosa: 0px;
+        }
+        to {
+            --inicio-avance-crema: 42px;
+            --inicio-avance-rosa: 84px;
+        }
+    }
+    .inicio-paralaje .perfil.inicio-capas { animation-range: 0px 420px; }
+    @supports (animation-timeline: scroll(root block)) {
+        .inicio-paralaje .perfil.inicio-capas { --inicio-reserva-rosa: 84px; }
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .inicio-paralaje .portada { position: relative; }
+    .inicio-paralaje .perfil.inicio-capas { animation: none; --inicio-reserva-rosa: 0px; }
+}
