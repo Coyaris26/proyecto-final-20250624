@@ -9,11 +9,9 @@
 ## Páginas
 
 - [Inicio](https://coyaris26.github.io/proyecto-final-20250624/index.html)
-- [Nosotros / Servicios](https://coyaris26.github.io/proyecto-final-20250624/nosotros.html)
 - [Catálogo](https://coyaris26.github.io/proyecto-final-20250624/catalogo.html)
-- [Contacto](https://coyaris26.github.io/proyecto-final-20250624/contacto.html)
 
-Las cuatro carpetas del inicio abren Identidad visual, Audiovisual, Diseño gráfico y Fotografía. El portafolio incluye 21 fichas individuales de proyectos; las series de imágenes se recorren con flechas e indicadores.
+Las cuatro carpetas del inicio abren Identidad visual, Audiovisual, Diseño gráfico y Fotografía. El portafolio incluye 22 fichas individuales de proyectos; las series de imágenes se recorren con flechas e indicadores.
 
 ## Enlaces de entrega
 
