@@ -626,7 +626,7 @@ html:has(> body.editorial) { scroll-behavior: auto; scroll-padding-top: 0; }
     margin: 0;
 }
 .editorial .enlace-pieza { overflow: hidden; text-decoration: none; }
-.editorial .enlace-pieza > img {
+.editorial .enlace-pieza img {
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -832,7 +832,7 @@ html:has(> body.editorial) { scroll-behavior: auto; scroll-padding-top: 0; }
         animation-range: entry 0% entry 100%;
     }
 }
-.editorial .pantalla-video { background: var(--azul) var(--poster) center / cover; }
+.editorial .pantalla-video { background: var(--vino) var(--poster) center / cover; }
 .editorial .pantalla-video > video {
     position: relative;
     height: auto;
@@ -840,7 +840,7 @@ html:has(> body.editorial) { scroll-behavior: auto; scroll-padding-top: 0; }
     max-height: 85svh;
     aspect-ratio: 16 / 9;
     object-fit: contain;
-    background: var(--azul);
+    background: var(--vino);
 }
 .editorial .otros-proyectos { padding-top: 40px; }
 .editorial .otros-proyectos > h2 { font-size: .8rem; font-weight: 400; text-transform: uppercase; letter-spacing: .08em; margin: 0 4% 24px; }
@@ -934,4 +934,30 @@ html:has(> body.editorial) { scroll-behavior: auto; scroll-padding-top: 0; }
     .pie-contacto .redes-pie { gap: 14px; }
     .pie-contacto .boton-red { width: 58px; height: 58px; }
     .pie-contacto .boton-red svg { width: 28px; height: 28px; }
+}
+
+/* Fondo de visión de proyectos en vino y sin brecha entre proyectos del catálogo */
+.editorial,
+.editorial .pieza,
+.editorial .relato-visual,
+.editorial .pantalla-video { --fondo-obra: var(--vino) !important; }
+.editorial .mosaico { gap: 0; }
+
+/* Móvil: zonas de toque cómodas (mínimo 44 px) */
+.editorial .cierre-carpeta a,
+.editorial .memoria-proyecto a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 700px) {
+    .editorial .punto-carrusel { width: 36px; height: 44px; }
+    .editorial .conteo-carrusel { font-size: .75rem; }
+}
+
+/* Móvil: las portadas horizontales se ven completas (sin recortar el logo) */
+.editorial .enlace-pieza picture { display: block; width: 100%; height: 100%; }
+@media (max-width: 700px) {
+    .editorial .enlace-pieza.horizontal { height: auto; min-height: 0; }
+    .editorial .enlace-pieza.horizontal img { height: auto; object-fit: contain; }
+    .editorial .enlace-pieza.horizontal ~ .panel-lectura { margin-top: 0; }
+    .editorial .enlace-pieza .collar-portada { object-position: 50% 82%; }
+    .editorial .pantalla-video { background-image: none; }
+    .editorial .pantalla-video .panel-lectura { margin-top: 0; }
 }
